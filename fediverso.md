@@ -4,3 +4,10 @@
 
 Il Fediverso è una rete di social media che possono comunicare l’uno tra l’altro.
 Facciamo un esempio: Non sarebbe bello, se potessi postare su Reddit, fare dei tweet, e guardare Instagram tutto su una sola app/piattaforma? Ecco il Fediverso. Sul Fediverso tutte queste piattaforme, come Feddit, Mastodon, Pixelfed e tante altre, possono comunicare e condividere informazioni tra loro come se fossero un’unico social media.
+
+## Come può essermi utile allontanarmi da i social media normali e migrare nel Fediverso?
+
+1. La protezione dei dati:
+Il Fediverso è protetto dalle “big tech” quindi il Fediverso non raccoglie dati su di te e su come lo usi.
+2. Zero pubblicità:
+Sul Fediverso, non ci sono ne pubblicità, e ne raccolgono i tuoi dati per venderli. Quindi per restare a galla, il Fediverso si basa su donazioni e donazioni soltanto.
