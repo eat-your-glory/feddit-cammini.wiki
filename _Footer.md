@@ -1,1 +1,1 @@
-Made with love by u/eatyourglory on feddit.it.
+Wiki fatta con amore da u/eatyourglory su feddit.
