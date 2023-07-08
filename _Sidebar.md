@@ -8,6 +8,10 @@
 ***
 ### Migrazione al Fediverso
 - [[Fediverso]]
+- [[Mastodon]]
+- [[Pixelfed]]
+- [[Lemmy/Feddit]]
+
 ***
 ### Archivio
 
