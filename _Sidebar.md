@@ -8,5 +8,5 @@
 
 Reddit-Cammini
 - [[reddit-cammini]]
-  - [[reddit-cammini-wiki]]
+  - [[reddit%E2%80%90cammini%E2%80%90wiki]]
 
