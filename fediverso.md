@@ -7,7 +7,9 @@ Facciamo un esempio: Non sarebbe bello, se potessi postare su Reddit, fare dei t
 
 ## Come può essermi utile allontanarmi da i social media normali e migrare nel Fediverso?
 
-1. La protezione dei dati:
+1. Zero dati raccolti:
 Il Fediverso è protetto dalle “big tech” quindi il Fediverso non raccoglie dati su di te e su come lo usi.
 2. Zero pubblicità:
 Sul Fediverso, non ci sono ne pubblicità, e ne raccolgono i tuoi dati per venderli. Quindi per restare a galla, il Fediverso si basa su donazioni e donazioni soltanto.
+3. Zero algoritmi:
+Il Fediverso (e i siti/app in esso) non hanno algoritmi (che raccolgono una marea di dati) e ti mostrano solo le cose dalle persone/community che segui, e le cose in tendenza tra tanti utenti.
