@@ -14,10 +14,10 @@ Sul Fediverso, non ci sono ne pubblicità, e ne raccolgono i tuoi dati per vende
 3. Zero algoritmi:
 Il Fediverso (e i siti/app in esso) non hanno algoritmi (che raccolgono una marea di dati) e ti mostrano solo le cose dalle persone/community che segui, e le cose in tendenza tra tanti utenti.
 
-##Altro sul Fediverso
+## Altro sul Fediverso
 
 Ecco una pagina dai Devol sul Fediverso: [https://devol.it/servizi/social-fediverso.html](https://devol.it/servizi/social-fediverso.html)
 
-##In conclusione
+## In conclusione
 
 Spero che abbiate capito l’importanza del Fediverso per la continua crescita del l’internet libero.
