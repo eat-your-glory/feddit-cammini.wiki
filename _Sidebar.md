@@ -5,6 +5,9 @@
 ### c/cammini
 - [c/cammini](https://github.com/eat-your-glory/feddit-cammini/wiki/feddit%E2%80%90cammini)
 ***
+###Migrazione al Fediverso
+
+***
 ### Archivio
 
 - [r/cammini](https://github.com/eat-your-glory/feddit-cammini/wiki/reddit%E2%80%90cammini)
