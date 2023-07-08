@@ -12,7 +12,7 @@
 - [[Fediverso]]
 - [[Mastodon]]
 - [[Pixelfed]]
-- [Lemmy/Feddit](https://github.com/eat-your-glory/feddit-cammini/wiki/lemmy%E2%80%90feddit)
+- [Lemmy-Feddit](https://github.com/eat-your-glory/feddit-cammini/wiki/lemmy%E2%80%90feddit)
 
 ***
 ### Archivio
