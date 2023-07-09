@@ -1,1 +1,1 @@
-Wiki fatta con amore da u/eatyourglory su feddit.
+Wiki creata/scritta da u/eatyourglory su feddit.
