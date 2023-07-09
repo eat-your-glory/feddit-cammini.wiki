@@ -12,3 +12,4 @@ Per alcune di queste non so ancora come fare, o nemmeno se siano fattibili: se v
 
 - Capire se c'è un modo per taggare i contenuti (per distinguere tra cammini / escursioni in giornata / domande su abbigliamento tecnico ecc,)
 
+- Altro (mandate un dm a @eatyourglory o a @Casiraghi per avere la vostra idea aggiunta a questa lista)
