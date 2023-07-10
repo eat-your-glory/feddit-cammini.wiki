@@ -3,4 +3,4 @@
 ## Portogallo
 
 ### Camino Primitivo de Santiago
-https://feddit.it/post/633959
+2022 (giugno) https://feddit.it/post/633959
