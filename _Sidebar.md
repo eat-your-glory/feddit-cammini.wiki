@@ -7,6 +7,7 @@
 - [c/cammini](https://github.com/eat-your-glory/feddit-cammini/wiki/feddit%E2%80%90cammini)
 - [[Cammini Italiani]]
 - [[Cammini Internazionali]]
+- [[Escursioni ‐ Alpi e Dolomiti]]
 ***
 ### Migrazione al Fediverso
 - [[Fediverso]]
